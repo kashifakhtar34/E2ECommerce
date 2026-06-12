@@ -4,6 +4,14 @@ pipeline {
     tools {
         maven 'Maven3' 
     }
+ stages {
+ 
+        stage('Checkout') {
+            steps {
+                git branch: 'main',
+                    url: 'https://github.com/kashifakhtar34/E2Ecommerce.git'
+            }
+        }
 
     stages {
         stage('Compile') {
